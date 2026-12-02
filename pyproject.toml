@@ -6,7 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "pycraft"
 version = "0.1.0"
 description = "A Minecraft-like game: OpenGL draws the world, Pyxel runs the window, the menus and the sound"
-readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "pyxel>=2.9",
